@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> THE ZORMIA STYLE-wear your choice</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <meta name="author" content="Ritesh.codes">
+    <meta name="description" content="Hey! want to wear yoyr choice so< join The Zormia Styles.Here u can buy better and new era fashion, With better quality.">
+    <meta name="keywords" content="Fashion,The Zormia Style,T-Shirts,Crop-tops,HTML,fashion">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="black-patch">
+            <div class="top_img">
+                <img src="./assets/white.png" alt>
+
+            </div>
+            <span>THE ZORMIA STYLE</span>
+        </div>
+        <div class="poster">
+            <img src="./assets/bg-poster.png" alt>
+
+        </div>
+        <a href="https://thezormiastyle.blinkstore.in/">
+            <div class="zormia-img">
+                <img src="./assets/title.png" alt> <br>
+            </div>
+        </a>
+        <nav>
+            <ul type="none">
+                <a href="https://thezormiastyle.blinkstore.in/shop/men-full-tshirt">
+                    <li>MEN</li>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/shop/women-tshirt">
+                    <li>WOMEN</li>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/shop/kid-hoodie">
+                    <li>KIDS</li>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/shop/hoodie">
+                    <li>HOODIES</li>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/shop/bottle" id="bottles">
+                    <li>BOTTLES</li>
+                </a>
+            </ul>
+        </nav>
+        <div class="bars nav-res ">
+            <i class="fa fa-bars bars_res symbols" onclick="nav_bars_open()" style="font-size: x-large;"> </i>
+        </div>
+        <div class="close nav-res">
+            <i class="fa fa-close symbols close" onclick="nav_bars_close()" style=" font-size: x-large; "></i>
+        </div>
+    </header>
+    <!-- <script src="script.js "></script> -->
+    <script>
+        function nav_bars_open() {
+            document.querySelector("nav ").style.visibility = "visible ";
+            document.querySelector("nav ").classList.add("animation");
+            document.querySelectorAll("i")[1].style.visibility = "visible";
+            document.querySelectorAll("i")[0].style.visibility = "hidden";
+        }
+
+        function nav_bars_close() {
+            document.querySelector("nav ").style.visibility = "hidden ";
+            document.querySelectorAll("i")[0].style.visibility = "visible";
+            document.querySelector("nav ").classList.add("animation_back");
+
+            document.querySelectorAll("i")[1].style.visibility = "hidden";
+        }
+    </script>
+    <div class="hr-s ">
+        <hr class="hr-2 ">
+        <hr class="hr-2 ">
+    </div>
+    <main>
+        <div class="mens_womens ">
+            <a href="https://thezormiastyle.blinkstore.in/shop/men-full-tshirt ">
+                <article class="gender_coll bg-men ">
+                    <span>MEN'S WEAR</span>
+                    <img src="./assets/mens.jpg " alt=" " class="mens ">
+                </article>
+            </a>
+            <a href="https://thezormiastyle.blinkstore.in/shop/women-tshirt">
+                <article class="gender_coll bg-women ">
+                    <span>WOMEN'S WEAR</span>
+                    <img src="./assets/womens.jpg " alt=" ">
+                </article>
+            </a>
+        </div>
+        <div class="hr-s ">
+            <hr class="hr-2 ">
+            <hr class="hr-2 ">
+        </div>
+        <div class="by_cloth ">
+            <button class="clth-btn " onclick="t_shirt()"><span>
+                        T-SHIRT'S
+                    </span></button>
+            <button class="clth-btn " onclick="crop_tops()"> <span>
+                        CROP TOP'S
+                    </span></button>
+            <button class="clth-btn " onclick="hoodies()"><span>
+                        HOODIES
+                    </span></button>
+        </div>
+        <div class="products ">
+            <div class="prdtc_img ">
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-CD91-F569-485C ">
+                    <div class="img "> <img src="./assets/prt8.png " alt=" "> </div>
+                </a>
+                <br>
+                <div class="font ">
+                    <span style=" text-decoration:none; " class="name">zormia's Unisex Round Neck Half
+                            Sleeve</span> <br>
+                    <span class="price " style="color:black; ">&#8377;
+                            599</span>
+                </div>
+            </div>
+            <div class="prdtc_img ">
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-5E6B-A9CA-42CE ">
+                    <div class="img "> <img src="./assets/prt3.png " alt=" "></div>
+                </a>
+                <br>
+                <div class="font "> <span class="name">Zormia's Unisex Round
+                            Neck Half Sleeve</span> <br>
+                    <span class="price " style="color:black; ">&#8377;
+                            599</span>
+                </div>
+            </div>
+            <div class="prdtc_img " style="transform: translateY(-10px); ">
+                <br>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-B603-510B-4AA2 ">
+                    <div class="img ">
+                        <img src="./assets/prt.1.png " alt=" " class="veiw_img ">
+                    </div>
+                </a>
+                <br>
+                <div class="font "> <span class="name">zormia's Unisex Round
+                            Neck Half Sleeve</span> <br>
+                    <span class="price " style="color:black; ">&#8377;
+                            599</span>
+                </div>
+            </div>
+            <div class=" prdtc_img ">
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-4587-51AA-4576 ">
+                    <div class="img "><img src="./assets/prt4.png " alt=" ">
+                    </div>
+                </a>
+                <br>
+                <div class="font "> <span class="name">zormia's Unisex Round
+                            Neck Half Sleeve</span> <br>
+                    <span class="price " style="color:black; ">&#8377;
+                            599</span>
+                </div>
+            </div>
+        </div>
+        <script src="products_change.js"></script>
+        <div class="hr-s ">
+            <hr class="hr-2 ">
+            <hr class="hr-2 ">
+        </div>
+        <div class="by-design">
+            <a href="https://thezormiastyle.blinkstore.in/design"> <span class="extra"> SHOP BY DESIGN</span></a>
+            <hr class="hr-2" style="width:100vw;">
+            <div class="designs">
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-B60C-F9D4-4BA6">
+                    <div class="pics">
+                        <img src="./assets/samurai.png" alt>
+                    </div>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-4587-51AA-4576">
+
+                    <div class="pics">
+                        <img src="./assets/bike.png" alt>
+                    </div>
+                </a>
+                <div class="pics">
+                    <img src="./assets/lion.png" alt>
+                </div>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-EF16-315D-4F7E">
+
+                    <div class="pics">
+                        <img src="./assets/men.png" style="background-color:white;" alt>
+                    </div>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-9108-2E3C-4AD3">
+
+                    <div class="pics">
+                        <img src="./assets/statue.png" alt style="background-color: white;">
+                    </div>
+                </a>
+                <div class="pics">
+                    <img src="./assets/samurai.png" alt>
+                </div>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-CD91-F569-485C">
+
+                    <div class="pics">
+                        <img src="./assets/game.png" alt>
+                    </div>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-5E90-C697-4F4E">
+
+                    <div class="pics">
+                        <img src="./assets/pretty.png" alt style="background-color: white;">
+                    </div>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/product/BPD-B603-510B-4AA2">
+
+                    <div class="pics"><img src="./assets/japan.png" alt></div>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/design/pod-S81gC7AgCevoUQ5">
+
+                    <div class="pics"><img src="./assets/soccer.png" alt></div>
+                </a>
+                <a href="https://thezormiastyle.blinkstore.in/design/pod-pQrUMXY4d6vk4J1">
+
+                    <div class="pics"><img src="./assets/swag.png" alt></div>
+                </a>
+            </div>
+        </div>
+
+    </main>
+    <br>
+    <hr class="hr-2 " style="width: 100vw;">
+    <hr class="hr-2 " style="width: 100vw;">
+    <hr style="width: 100vw;background-color: white;">
+    <footer>
+        <div class="black">
+            <div class="rights"> <span> &copy All rights reserved by THE
+                        ZORMIA STYLE
+
+                    </span>
+                <span>Made by R.K.CODES</span></div>
+            <div class="logo">
+                <a href="#header">
+                    <img src="./assets/title.png" alt>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>

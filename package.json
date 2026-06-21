@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "animate.css": "^4.1.1"
+  },
+  "name": "zormia-styles",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000Z\u0000o\u0000r\u0000m\u0000i\u0000a\u0000-\u0000s\u0000t\u0000y\u0000l\u0000e\u0000\r\u0000 \u0000#\u0000 \u0000Z\u0000o\u0000r\u0000m\u0000i\u0000a\u0000-\u0000s\u0000t\u0000y\u0000l\u0000e\u0000\r\u0000 \u0000",
+  "main": "products_change.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
